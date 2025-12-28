@@ -1,0 +1,1 @@
+# hosting-a-static-website-on-azure-using-terraform
